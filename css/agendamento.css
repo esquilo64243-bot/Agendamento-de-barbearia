@@ -454,12 +454,17 @@ select option {
 
 .select-servico-area button {
   border: none;
+  min-height: 52px;
   border-radius: 16px;
   padding: 0 20px;
   cursor: pointer;
   font-weight: 900;
+  font-size: 15px;
   background: linear-gradient(135deg, #d4af37, #f8e38c);
   color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .servicos-selecionados-box {
@@ -845,5 +850,61 @@ select option {
 
   .modal-resumo strong {
     text-align: left;
+  }
+}
+
+/* ============================= */
+/* AJUSTE SERVIÇOS / BARBEIROS MOBILE */
+/* ============================= */
+
+@media (max-width: 480px) {
+  @media (max-width: 480px) {
+    .select-servico-area {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .select-servico-area button {
+      width: 100%;
+      height: 52px;
+      min-height: 52px;
+      border-radius: 16px;
+    }
+  }
+
+  .barbers-grid {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding-bottom: 14px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .barber-card {
+    min-width: 78%;
+    padding: 22px;
+    scroll-snap-align: start;
+  }
+
+  .barber-card:hover {
+    transform: none;
+  }
+
+  .avatar {
+    width: 58px;
+    height: 58px;
+    font-size: 23px;
+    margin-bottom: 14px;
+  }
+
+  .barber-card h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+  }
+
+  .barber-card p {
+    font-size: 15px;
+    margin-bottom: 0;
   }
 }
